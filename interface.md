@@ -68,4 +68,45 @@
 ]
 </code></pre>
 
+### GetCheckTypeDaily
+> get daily check type according to region id.
+<pre><code>
+{"RegionID":"1"}
+</code></pre>
+
+<pre><code>
+[                                      <strong>json array</strong>
+    {
+        "ID":"1",
+        "RegionID":"1",
+        "RegionName":"quyu1",
+        "TypeNo":"1",                  <strong>TypeNo</strong>
+        "TypeName":"公厕保洁"           <strong>TypeName</strong>
+    }
+]
+</code></pre>
+
+### GetCheckSpecDaily
+> get check specific according to region id and check type id.
+<pre><code>
+{"RegionID":"1","CheckTypeID":"1"}
+</code></pre>
+
+<pre><code>
+[
+    {
+        "ID":"1",
+        "RegionID":"1",
+        "RegionName":"quyu1",
+        "CheckTypeID":"1",
+        "CheckTypeNo":"1",
+        "CheckTypeName":"（一）人力清扫及保洁",
+        "CheckSpecNo":"001",                                         <strong>No.</strong>
+        "CheckSpecDetail":"1、一类道路保洁时间从4:00—21:00，共17小时，要求4:00—7:30全面大扫一次，13:30—17:00全面大扫一次，不得漏扫，其余时间巡回保洁",                                                 <strong>Description</strong>
+        "DeductAmountLow":"200",
+        "DeductAmountHigh":"200"
+    }
+]
+</code></pre>
+
 
