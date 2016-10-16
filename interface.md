@@ -1,17 +1,15 @@
-## 环卫服务检查考核及质量验收系统(桂城)接口  
+# 环卫服务检查考核及质量验收系统(桂城)接口  
 
-接口地址 http://***/Data.asmx/MethodName?para=**
+> 接口地址 http://***/Data.asmx/MethodName?para=**
 
-例如    http://localhost:41200/Data.asmx/Login?para={"AccountName":"admin","Password":"12345"}
+> 例如    http://localhost:41200/Data.asmx/Login?para={"AccountName":"admin","Password":"12345"}
 
-* Login
+### Login
 
-Input:
 <pre><code>
 {"AccountName":"admin","Password":"12345"}
 </code></pre>
 
-Output:
 <pre><code>
 {
     "Result": "1",
@@ -26,14 +24,12 @@ Output:
 }
 </code></pre>
 
-* GetCheckRegionsByAccount
+### GetCheckRegionsByAccount
 
-Input:
 <pre><code>
 {"AccountName":"admin"}
 </code></pre>
 
-Output:
 <pre><code>
 [                                      <strong>json array</strong>
     {
